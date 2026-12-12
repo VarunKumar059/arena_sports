@@ -1,0 +1,726 @@
+{
+  "users": [
+    {
+      "_id": "194846617a04657ff3200392",
+      "username": "tejesh",
+      "email": "tejesh@arenaesports.gg",
+      "password": "$2a$10$biTn6ZBp6FO/2JXkb2SGKuS8mwsY7bH4eGl.lfFGRn1AbrdAlOXEa",
+      "role": "admin",
+      "stats": {
+        "matches": 17,
+        "wins": 8,
+        "losses": 9,
+        "points": 300
+      },
+      "createdAt": "2026-12-12T19:59:07.974Z"
+    },
+    {
+      "_id": "86f82451d4831282c0b7a4ea",
+      "username": "lord_VK_team",
+      "email": "lordvk@arenaesports.gg",
+      "password": "$2a$10$biTn6ZBp6FO/2JXkb2SGKuNjgkiYE8xYgbEXBmOeDCEHFDJmIlYCO",
+      "role": "player",
+      "stats": {
+        "matches": 14,
+        "wins": 12,
+        "losses": 2,
+        "points": 350
+      },
+      "createdAt": "2026-12-12T19:59:07.975Z"
+    },
+    {
+      "_id": "f25249d9ca663d1a74eb6c53",
+      "username": "babu_king",
+      "email": "babuking@arenaesports.gg",
+      "password": "$2a$10$biTn6ZBp6FO/2JXkb2SGKuNjgkiYE8xYgbEXBmOeDCEHFDJmIlYCO",
+      "role": "player",
+      "stats": {
+        "matches": 12,
+        "wins": 9,
+        "losses": 3,
+        "points": 240
+      },
+      "createdAt": "2026-12-12T19:59:07.975Z"
+    },
+    {
+      "_id": "3d759b4f9270452ed279c968",
+      "username": "mrattitude",
+      "email": "mrattitude@arenaesports.gg",
+      "password": "$2a$10$biTn6ZBp6FO/2JXkb2SGKuNjgkiYE8xYgbEXBmOeDCEHFDJmIlYCO",
+      "role": "player",
+      "stats": {
+        "matches": 10,
+        "wins": 6,
+        "losses": 4,
+        "points": 170
+      },
+      "createdAt": "2026-12-12T19:59:07.975Z"
+    },
+    {
+      "_id": "25a3686b0c99abafad123034",
+      "username": "mohan",
+      "email": "mohan@arenaesports.gg",
+      "password": "$2a$10$biTn6ZBp6FO/2JXkb2SGKuNjgkiYE8xYgbEXBmOeDCEHFDJmIlYCO",
+      "role": "player",
+      "stats": {
+        "matches": 8,
+        "wins": 4,
+        "losses": 4,
+        "points": 120
+      },
+      "createdAt": "2026-12-12T19:59:07.975Z"
+    },
+    {
+      "_id": "e32ed9f839aad6375ee63afa",
+      "username": "AkshayTeam",
+      "email": "akshayteam@arenaesports.gg",
+      "password": "$2a$10$biTn6ZBp6FO/2JXkb2SGKuNjgkiYE8xYgbEXBmOeDCEHFDJmIlYCO",
+      "role": "player",
+      "stats": {
+        "matches": 15,
+        "wins": 14,
+        "losses": 1,
+        "points": 500
+      },
+      "createdAt": "2026-12-12T19:59:07.975Z"
+    },
+    {
+      "_id": "795cc4c0fe29cef5c203afb8",
+      "username": "rohit",
+      "email": "rohit@arenaesports.gg",
+      "password": "$2a$10$biTn6ZBp6FO/2JXkb2SGKuNjgkiYE8xYgbEXBmOeDCEHFDJmIlYCO",
+      "role": "player",
+      "stats": {
+        "matches": 8,
+        "wins": 8,
+        "losses": 0,
+        "points": 200
+      },
+      "createdAt": "2026-12-12T19:59:07.975Z"
+    },
+    {
+      "_id": "f0de654adb32e6ce4d75cfe3",
+      "username": "dino",
+      "email": "dino@arenaesports.gg",
+      "password": "$2a$10$biTn6ZBp6FO/2JXkb2SGKuNjgkiYE8xYgbEXBmOeDCEHFDJmIlYCO",
+      "role": "player",
+      "stats": {
+        "matches": 3,
+        "wins": 1,
+        "losses": 2,
+        "points": 35
+      },
+      "createdAt": "2026-12-12T19:59:07.975Z"
+    },
+    {
+      "_id": "51a82ccff863f51012e8a827",
+      "username": "ArenaPlayer8",
+      "email": "player8@arenaesports.gg",
+      "password": "$2a$10$biTn6ZBp6FO/2JXkb2SGKuNjgkiYE8xYgbEXBmOeDCEHFDJmIlYCO",
+      "role": "player",
+      "stats": {
+        "matches": 8,
+        "wins": 4,
+        "losses": 4,
+        "points": 120
+      },
+      "createdAt": "2026-12-12T19:59:07.975Z"
+    },
+    {
+      "_id": "5ee9f2a55553627f198c38f7",
+      "username": "ArenaPlayer9",
+      "email": "player9@arenaesports.gg",
+      "password": "$2a$10$biTn6ZBp6FO/2JXkb2SGKuNjgkiYE8xYgbEXBmOeDCEHFDJmIlYCO",
+      "role": "player",
+      "stats": {
+        "matches": 7,
+        "wins": 7,
+        "losses": 0,
+        "points": 175
+      },
+      "createdAt": "2026-12-12T19:59:07.975Z"
+    },
+    {
+      "_id": "6879f5219866526b5c1ff0b5",
+      "username": "ArenaPlayer10",
+      "email": "player10@arenaesports.gg",
+      "password": "$2a$10$biTn6ZBp6FO/2JXkb2SGKuNjgkiYE8xYgbEXBmOeDCEHFDJmIlYCO",
+      "role": "player",
+      "stats": {
+        "matches": 2,
+        "wins": 0,
+        "losses": 2,
+        "points": 10
+      },
+      "createdAt": "2026-12-12T19:59:07.975Z"
+    },
+    {
+      "_id": "53df766053c5b2c4d40b3735",
+      "username": "ArenaPlayer11",
+      "email": "player11@arenaesports.gg",
+      "password": "$2a$10$biTn6ZBp6FO/2JXkb2SGKuNjgkiYE8xYgbEXBmOeDCEHFDJmIlYCO",
+      "role": "player",
+      "stats": {
+        "matches": 7,
+        "wins": 3,
+        "losses": 4,
+        "points": 95
+      },
+      "createdAt": "2026-12-12T19:59:07.975Z"
+    },
+    {
+      "_id": "5e94848c0ab25bf82dbf68f0",
+      "username": "ArenaPlayer12",
+      "email": "player12@arenaesports.gg",
+      "password": "$2a$10$biTn6ZBp6FO/2JXkb2SGKuNjgkiYE8xYgbEXBmOeDCEHFDJmIlYCO",
+      "role": "player",
+      "stats": {
+        "matches": 6,
+        "wins": 6,
+        "losses": 0,
+        "points": 150
+      },
+      "createdAt": "2026-12-12T19:59:07.975Z"
+    },
+    {
+      "_id": "84ba333191cf846d188b6c60",
+      "username": "ArenaPlayer13",
+      "email": "player13@arenaesports.gg",
+      "password": "$2a$10$biTn6ZBp6FO/2JXkb2SGKuNjgkiYE8xYgbEXBmOeDCEHFDJmIlYCO",
+      "role": "player",
+      "stats": {
+        "matches": 11,
+        "wins": 9,
+        "losses": 2,
+        "points": 235
+      },
+      "createdAt": "2026-12-12T19:59:07.975Z"
+    },
+    {
+      "_id": "7da2d2e7cc0dc68a052bebfd",
+      "username": "ArenaPlayer14",
+      "email": "player14@arenaesports.gg",
+      "password": "$2a$10$biTn6ZBp6FO/2JXkb2SGKuNjgkiYE8xYgbEXBmOeDCEHFDJmIlYCO",
+      "role": "player",
+      "stats": {
+        "matches": 6,
+        "wins": 2,
+        "losses": 4,
+        "points": 70
+      },
+      "createdAt": "2026-12-12T19:59:07.975Z"
+    },
+    {
+      "_id": "668088469226dd7f846c2e69",
+      "username": "ArenaPlayer15",
+      "email": "player15@arenaesports.gg",
+      "password": "$2a$10$biTn6ZBp6FO/2JXkb2SGKuNjgkiYE8xYgbEXBmOeDCEHFDJmIlYCO",
+      "role": "player",
+      "stats": {
+        "matches": 5,
+        "wins": 5,
+        "losses": 0,
+        "points": 125
+      },
+      "createdAt": "2026-12-12T19:59:07.975Z"
+    },
+    {
+      "_id": "7dd65d2ace1580aad24d3bbb",
+      "username": "ArenaPlayer16",
+      "email": "player16@arenaesports.gg",
+      "password": "$2a$10$biTn6ZBp6FO/2JXkb2SGKuNjgkiYE8xYgbEXBmOeDCEHFDJmIlYCO",
+      "role": "player",
+      "stats": {
+        "matches": 10,
+        "wins": 8,
+        "losses": 2,
+        "points": 210
+      },
+      "createdAt": "2026-12-12T19:59:07.975Z"
+    },
+    {
+      "_id": "fd2168d3473228d9ca04f4c9",
+      "username": "ArenaPlayer17",
+      "email": "player17@arenaesports.gg",
+      "password": "$2a$10$biTn6ZBp6FO/2JXkb2SGKuNjgkiYE8xYgbEXBmOeDCEHFDJmIlYCO",
+      "role": "player",
+      "stats": {
+        "matches": 5,
+        "wins": 1,
+        "losses": 4,
+        "points": 45
+      },
+      "createdAt": "2026-12-12T19:59:07.975Z"
+    },
+    {
+      "_id": "1eee870c9a5aeb853e4f0a99",
+      "username": "ArenaPlayer18",
+      "email": "player18@arenaesports.gg",
+      "password": "$2a$10$biTn6ZBp6FO/2JXkb2SGKuNjgkiYE8xYgbEXBmOeDCEHFDJmIlYCO",
+      "role": "player",
+      "stats": {
+        "matches": 4,
+        "wins": 4,
+        "losses": 0,
+        "points": 100
+      },
+      "createdAt": "2026-12-12T19:59:07.975Z"
+    },
+    {
+      "_id": "b2481b9618d531dbb183b53d",
+      "username": "ArenaPlayer19",
+      "email": "player19@arenaesports.gg",
+      "password": "$2a$10$biTn6ZBp6FO/2JXkb2SGKuNjgkiYE8xYgbEXBmOeDCEHFDJmIlYCO",
+      "role": "player",
+      "stats": {
+        "matches": 9,
+        "wins": 7,
+        "losses": 2,
+        "points": 185
+      },
+      "createdAt": "2026-12-12T19:59:07.975Z"
+    },
+    {
+      "_id": "a4b113bbad1762df1109ea8a",
+      "username": "ArenaPlayer20",
+      "email": "player20@arenaesports.gg",
+      "password": "$2a$10$biTn6ZBp6FO/2JXkb2SGKuNjgkiYE8xYgbEXBmOeDCEHFDJmIlYCO",
+      "role": "player",
+      "stats": {
+        "matches": 4,
+        "wins": 0,
+        "losses": 4,
+        "points": 20
+      },
+      "createdAt": "2026-12-12T19:59:07.975Z"
+    },
+    {
+      "_id": "31f7025d2283e46c3657ba54",
+      "username": "ArenaPlayer21",
+      "email": "player21@arenaesports.gg",
+      "password": "$2a$10$biTn6ZBp6FO/2JXkb2SGKuNjgkiYE8xYgbEXBmOeDCEHFDJmIlYCO",
+      "role": "player",
+      "stats": {
+        "matches": 3,
+        "wins": 3,
+        "losses": 0,
+        "points": 75
+      },
+      "createdAt": "2026-12-12T19:59:07.975Z"
+    },
+    {
+      "_id": "caa6792ec723bf92bd219cb4",
+      "username": "ArenaPlayer22",
+      "email": "player22@arenaesports.gg",
+      "password": "$2a$10$biTn6ZBp6FO/2JXkb2SGKuNjgkiYE8xYgbEXBmOeDCEHFDJmIlYCO",
+      "role": "player",
+      "stats": {
+        "matches": 8,
+        "wins": 6,
+        "losses": 2,
+        "points": 160
+      },
+      "createdAt": "2026-12-12T19:59:07.975Z"
+    },
+    {
+      "_id": "b6ce6429717be534325a53c3",
+      "username": "ArenaPlayer23",
+      "email": "player23@arenaesports.gg",
+      "password": "$2a$10$biTn6ZBp6FO/2JXkb2SGKuNjgkiYE8xYgbEXBmOeDCEHFDJmIlYCO",
+      "role": "player",
+      "stats": {
+        "matches": 13,
+        "wins": 9,
+        "losses": 4,
+        "points": 245
+      },
+      "createdAt": "2026-12-12T19:59:07.975Z"
+    },
+    {
+      "_id": "a4e66b72225c5e1a87ad4316",
+      "username": "ArenaPlayer24",
+      "email": "player24@arenaesports.gg",
+      "password": "$2a$10$biTn6ZBp6FO/2JXkb2SGKuNjgkiYE8xYgbEXBmOeDCEHFDJmIlYCO",
+      "role": "player",
+      "stats": {
+        "matches": 2,
+        "wins": 2,
+        "losses": 0,
+        "points": 50
+      },
+      "createdAt": "2026-12-12T19:59:07.975Z"
+    },
+    {
+      "_id": "e9d6f57d1fdf3bd0a5346cd3",
+      "username": "ArenaPlayer25",
+      "email": "player25@arenaesports.gg",
+      "password": "$2a$10$biTn6ZBp6FO/2JXkb2SGKuNjgkiYE8xYgbEXBmOeDCEHFDJmIlYCO",
+      "role": "player",
+      "stats": {
+        "matches": 7,
+        "wins": 5,
+        "losses": 2,
+        "points": 135
+      },
+      "createdAt": "2026-12-12T19:59:07.975Z"
+    },
+    {
+      "_id": "a848ee7950344e52a1b4700b",
+      "username": "ArenaPlayer26",
+      "email": "player26@arenaesports.gg",
+      "password": "$2a$10$biTn6ZBp6FO/2JXkb2SGKuNjgkiYE8xYgbEXBmOeDCEHFDJmIlYCO",
+      "role": "player",
+      "stats": {
+        "matches": 12,
+        "wins": 8,
+        "losses": 4,
+        "points": 220
+      },
+      "createdAt": "2026-12-12T19:59:07.975Z"
+    },
+    {
+      "_id": "89854f77b6a64d1b93992fd7",
+      "username": "ArenaPlayer27",
+      "email": "player27@arenaesports.gg",
+      "password": "$2a$10$biTn6ZBp6FO/2JXkb2SGKuNjgkiYE8xYgbEXBmOeDCEHFDJmIlYCO",
+      "role": "player",
+      "stats": {
+        "matches": 1,
+        "wins": 1,
+        "losses": 0,
+        "points": 25
+      },
+      "createdAt": "2026-12-12T19:59:07.975Z"
+    },
+    {
+      "_id": "d0253dd214b4f08471418f4e",
+      "username": "ArenaPlayer28",
+      "email": "player28@arenaesports.gg",
+      "password": "$2a$10$biTn6ZBp6FO/2JXkb2SGKuNjgkiYE8xYgbEXBmOeDCEHFDJmIlYCO",
+      "role": "player",
+      "stats": {
+        "matches": 6,
+        "wins": 4,
+        "losses": 2,
+        "points": 110
+      },
+      "createdAt": "2026-12-12T19:59:07.975Z"
+    },
+    {
+      "_id": "7b6f25eda6b69b7458ac13a7",
+      "username": "ArenaPlayer29",
+      "email": "player29@arenaesports.gg",
+      "password": "$2a$10$biTn6ZBp6FO/2JXkb2SGKuNjgkiYE8xYgbEXBmOeDCEHFDJmIlYCO",
+      "role": "player",
+      "stats": {
+        "matches": 11,
+        "wins": 7,
+        "losses": 4,
+        "points": 195
+      },
+      "createdAt": "2026-12-12T19:59:07.975Z"
+    },
+    {
+      "_id": "9b39deb911c0c6c60dba110a",
+      "username": "ArenaPlayer30",
+      "email": "player30@arenaesports.gg",
+      "password": "$2a$10$biTn6ZBp6FO/2JXkb2SGKuNjgkiYE8xYgbEXBmOeDCEHFDJmIlYCO",
+      "role": "player",
+      "stats": {
+        "matches": 0,
+        "wins": 0,
+        "losses": 0,
+        "points": 0
+      },
+      "createdAt": "2026-12-12T19:59:07.975Z"
+    },
+    {
+      "_id": "ac5a5c8ee0af226203b7a8a7",
+      "username": "josh",
+      "email": "akshayrajbollavarapu712@gmail.com",
+      "password": "$2a$10$PmbHWIQgJYuu1jX8byuG6eoa.4TTHiD.m.JnvsxPojijrq7e/ck.y",
+      "role": "player",
+      "stats": {
+        "matches": 0,
+        "wins": 0,
+        "losses": 0,
+        "points": 0
+      },
+      "createdAt": "2026-12-12T21:24:27.800Z"
+    },
+    {
+      "_id": "da457a31c605f77e34ae03c0",
+      "username": "drona",
+      "email": "drona@gmail.com",
+      "password": "$2a$10$sKyQIgN5SOrB47jcifHpJOaMQlKMG5gEst4gLlW6GHmblC359ETX2",
+      "role": "player",
+      "stats": {
+        "matches": 0,
+        "wins": 0,
+        "losses": 0,
+        "points": 0
+      },
+      "createdAt": "2026-12-12T21:45:21.314Z"
+    }
+  ],
+  "tournaments": [
+    {
+      "_id": "2cf5db6e473d7920a4970556",
+      "name": "Neon Strike Championship",
+      "game": "Valorant",
+      "bannerUrl": "https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=1200&q=80",
+      "description": "Compete in a high-stakes 5v5 tactical shooter bracket.",
+      "entryInfo": "Free Entry • Verified Account",
+      "prizePool": "$5,000",
+      "startDate": "2026-12-14T19:59:07.975Z",
+      "maxPlayers": 32,
+      "currentPlayers": 4,
+      "status": "Upcoming",
+      "createdBy": "194846617a04657ff3200392",
+      "createdAt": "2026-12-12T19:59:07.975Z"
+    },
+    {
+      "_id": "9fa27982f19bdbe8efca4d42",
+      "name": "Arena Apex Clash",
+      "game": "Counter-Strike 2",
+      "bannerUrl": "https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=1200&q=80",
+      "description": "Fast-paced CS2 community showdown with instant leaderboard points.",
+      "entryInfo": "Free Entry",
+      "prizePool": "$2,500",
+      "startDate": "2026-12-12T19:59:07.975Z",
+      "maxPlayers": 16,
+      "currentPlayers": 3,
+      "status": "Live",
+      "createdBy": "194846617a04657ff3200392",
+      "createdAt": "2026-12-12T19:59:07.975Z"
+    },
+    {
+      "_id": "8bebc2a2c5a7dbaea35925f3",
+      "name": "Cyber League Cup",
+      "game": "League of Legends",
+      "bannerUrl": "https://images.unsplash.com/photo-1560253023-3ec5d502959f?auto=format&fit=crop&w=1200&q=80",
+      "description": "Summoner Rift weekend cup open to amateur and semi-pro squads.",
+      "entryInfo": "Free Entry",
+      "prizePool": "$3,000",
+      "startDate": "2026-12-17T19:59:07.975Z",
+      "maxPlayers": 64,
+      "currentPlayers": 1,
+      "status": "Upcoming",
+      "createdBy": "194846617a04657ff3200392",
+      "createdAt": "2026-12-12T19:59:07.975Z"
+    },
+    {
+      "_id": "7c10b98b4397d5ff21f6c484",
+      "name": "Rocket Boost Showdown",
+      "game": "Rocket League",
+      "bannerUrl": "https://images.unsplash.com/photo-1538481199705-c710c4e965fc?auto=format&fit=crop&w=1200&q=80",
+      "description": "High-flying 3v3 car soccer action.",
+      "entryInfo": "Free Entry",
+      "prizePool": "$1,500",
+      "startDate": "2026-12-22T19:59:07.975Z",
+      "maxPlayers": 24,
+      "currentPlayers": 0,
+      "status": "Upcoming",
+      "createdBy": "194846617a04657ff3200392",
+      "createdAt": "2026-12-12T19:59:07.975Z"
+    },
+    {
+      "_id": "a8efe254bd810f81fa9a99f3",
+      "name": "Winter Invitational Finals",
+      "game": "Valorant",
+      "bannerUrl": "https://images.unsplash.com/photo-1593305841991-05c297ba4575?auto=format&fit=crop&w=1200&q=80",
+      "description": "Completed invitational event showcasing top Arena Esports contenders.",
+      "entryInfo": "Invite / Open Qualifier",
+      "prizePool": "$4,000",
+      "startDate": "2026-12-10T19:59:07.975Z",
+      "maxPlayers": 16,
+      "currentPlayers": 4,
+      "status": "Completed",
+      "createdBy": "194846617a04657ff3200392",
+      "createdAt": "2026-12-12T19:59:07.975Z"
+    },
+    {
+      "_id": "5e84e718321d4f87504d64ba",
+      "name": "Midnight Frag Series",
+      "game": "Counter-Strike 2",
+      "bannerUrl": "https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=1200&q=80",
+      "description": "Late-night CS2 elimination bracket for rising squads.",
+      "entryInfo": "Free Entry",
+      "prizePool": "$1,200",
+      "startDate": "2026-12-14T19:59:07.975Z",
+      "maxPlayers": 32,
+      "currentPlayers": 0,
+      "status": "Upcoming",
+      "createdBy": "194846617a04657ff3200392",
+      "createdAt": "2026-12-12T19:59:07.975Z"
+    },
+    {
+      "_id": "041b321fede508cc3437c480",
+      "name": "Emerald Rift Open",
+      "game": "League of Legends",
+      "bannerUrl": "https://images.unsplash.com/photo-1560253023-3ec5d502959f?auto=format&fit=crop&w=1200&q=80",
+      "description": "Open 5v5 Summoner Rift bracket with seasonal ranking points.",
+      "entryInfo": "Free Entry",
+      "prizePool": "$2,000",
+      "startDate": "2026-12-17T19:59:07.975Z",
+      "maxPlayers": 32,
+      "currentPlayers": 0,
+      "status": "Upcoming",
+      "createdBy": "194846617a04657ff3200392",
+      "createdAt": "2026-12-12T19:59:07.975Z"
+    },
+    {
+      "_id": "7878c231c302d447957345d0",
+      "name": "Turbo Boost Masters",
+      "game": "Rocket League",
+      "bannerUrl": "https://images.unsplash.com/photo-1538481199705-c710c4e965fc?auto=format&fit=crop&w=1200&q=80",
+      "description": "3v3 Rocket League masters cup with live bracket updates.",
+      "entryInfo": "Free Entry",
+      "prizePool": "$1,800",
+      "startDate": "2026-12-12T19:59:07.975Z",
+      "maxPlayers": 16,
+      "currentPlayers": 0,
+      "status": "Live",
+      "createdBy": "194846617a04657ff3200392",
+      "createdAt": "2026-12-12T19:59:07.975Z"
+    },
+    {
+      "_id": "a48ba79d3ffa30067e2ed3ed",
+      "name": "Valorant Vanguard Cup",
+      "game": "Valorant",
+      "bannerUrl": "https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=1200&q=80",
+      "description": "Tactical shooter cup for verified Arena Esports teams.",
+      "entryInfo": "Free Entry",
+      "prizePool": "$3,500",
+      "startDate": "2026-12-22T19:59:07.975Z",
+      "maxPlayers": 64,
+      "currentPlayers": 0,
+      "status": "Upcoming",
+      "createdBy": "194846617a04657ff3200392",
+      "createdAt": "2026-12-12T19:59:07.975Z"
+    },
+    {
+      "_id": "03b5ad0cf87a2d9437c44819",
+      "name": "Proving Grounds Classic",
+      "game": "Counter-Strike 2",
+      "bannerUrl": "https://images.unsplash.com/photo-1593305841991-05c297ba4575?auto=format&fit=crop&w=1200&q=80",
+      "description": "Completed community classic featuring top regional contenders.",
+      "entryInfo": "Free Entry",
+      "prizePool": "$2,200",
+      "startDate": "2026-12-10T19:59:07.975Z",
+      "maxPlayers": 16,
+      "currentPlayers": 0,
+      "status": "Completed",
+      "createdBy": "194846617a04657ff3200392",
+      "createdAt": "2026-12-12T19:59:07.975Z"
+    }
+  ],
+  "registrations": [
+    {
+      "_id": "791e826e1ce6aca1471a142a",
+      "tournament": "2cf5db6e473d7920a4970556",
+      "user": "86f82451d4831282c0b7a4ea",
+      "status": "confirmed",
+      "createdAt": "2026-12-12T19:59:07.975Z"
+    },
+    {
+      "_id": "6b3fd81a08c4acca0b754510",
+      "tournament": "2cf5db6e473d7920a4970556",
+      "user": "f25249d9ca663d1a74eb6c53",
+      "status": "confirmed",
+      "createdAt": "2026-12-12T19:59:07.975Z"
+    },
+    {
+      "_id": "3e635f7656827ea555e7af91",
+      "tournament": "2cf5db6e473d7920a4970556",
+      "user": "3d759b4f9270452ed279c968",
+      "status": "confirmed",
+      "createdAt": "2026-12-12T19:59:07.975Z"
+    },
+    {
+      "_id": "a6ad15d6ac9a9cee3934a967",
+      "tournament": "9fa27982f19bdbe8efca4d42",
+      "user": "86f82451d4831282c0b7a4ea",
+      "status": "confirmed",
+      "createdAt": "2026-12-12T19:59:07.975Z"
+    },
+    {
+      "_id": "7a90cd9266b8700011671f6e",
+      "tournament": "9fa27982f19bdbe8efca4d42",
+      "user": "25a3686b0c99abafad123034",
+      "status": "confirmed",
+      "createdAt": "2026-12-12T19:59:07.975Z"
+    },
+    {
+      "_id": "a2d9df17104c7e4f5a54a07c",
+      "tournament": "8bebc2a2c5a7dbaea35925f3",
+      "user": "f25249d9ca663d1a74eb6c53",
+      "status": "confirmed",
+      "createdAt": "2026-12-12T19:59:07.975Z"
+    },
+    {
+      "_id": "8fdb00685216dd7631e04407",
+      "tournament": "a8efe254bd810f81fa9a99f3",
+      "user": "86f82451d4831282c0b7a4ea",
+      "status": "confirmed",
+      "createdAt": "2026-12-12T19:59:07.975Z"
+    },
+    {
+      "_id": "c5b8da2a291783244cc4a286",
+      "tournament": "a8efe254bd810f81fa9a99f3",
+      "user": "f25249d9ca663d1a74eb6c53",
+      "status": "confirmed",
+      "createdAt": "2026-12-12T19:59:07.975Z"
+    },
+    {
+      "_id": "8cb7a0da49855a9f770e6333",
+      "tournament": "a8efe254bd810f81fa9a99f3",
+      "user": "3d759b4f9270452ed279c968",
+      "status": "confirmed",
+      "createdAt": "2026-12-12T19:59:07.975Z"
+    },
+    {
+      "_id": "d746b38e3482ad4f71b7a35d",
+      "tournament": "a8efe254bd810f81fa9a99f3",
+      "user": "25a3686b0c99abafad123034",
+      "status": "confirmed",
+      "createdAt": "2026-12-12T19:59:07.975Z"
+    },
+    {
+      "_id": "8318f9c775eee549524b717f",
+      "tournament": "9fa27982f19bdbe8efca4d42",
+      "user": "ac5a5c8ee0af226203b7a8a7",
+      "status": "confirmed",
+      "createdAt": "2026-12-12T21:24:36.472Z"
+    },
+    {
+      "_id": "b2bd694d8896004e945dc7a7",
+      "tournament": "2cf5db6e473d7920a4970556",
+      "user": "da457a31c605f77e34ae03c0",
+      "status": "confirmed",
+      "createdAt": "2026-12-12T21:46:05.425Z"
+    }
+  ],
+  "matches": [
+    {
+      "_id": "ee7366c03f1beb687f2e85b6",
+      "tournament": "a8efe254bd810f81fa9a99f3",
+      "player1": "86f82451d4831282c0b7a4ea",
+      "player2": "f25249d9ca663d1a74eb6c53",
+      "winner": "86f82451d4831282c0b7a4ea",
+      "score": "2 - 1",
+      "round": "Grand Final",
+      "playedAt": "2026-12-12T19:59:07.975Z"
+    },
+    {
+      "_id": "8ae28d266bc69401a4b1eff4",
+      "tournament": "a8efe254bd810f81fa9a99f3",
+      "player1": "3d759b4f9270452ed279c968",
+      "player2": "25a3686b0c99abafad123034",
+      "winner": "3d759b4f9270452ed279c968",
+      "score": "2 - 0",
+      "round": "Semifinal",
+      "playedAt": "2026-12-12T19:59:07.975Z"
+    }
+  ]
+}

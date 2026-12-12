@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ARENA ESPORTS — Play Hard. Win Big.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <!-- Navigation Bar -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="logo" data-view="home">
+        <span class="logo-mark">A</span>
+        <span class="logo-text">ARENA <span class="accent">ESPORTS</span></span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home" class="nav-link active" data-view="home">Home</a>
+        <a href="#tournaments" class="nav-link" data-view="tournaments">Tournaments</a>
+        <a href="#leaderboard" class="nav-link" data-view="leaderboard">Leaderboard</a>
+        <a href="#dashboard" class="nav-link hidden" id="navPlayerDash" data-view="dashboard">Dashboard</a>
+        <a href="#admin" class="nav-link hidden" id="navAdminDash" data-view="admin">Admin</a>
+      </nav>
+
+      <div class="nav-actions" id="navActions">
+        <button class="btn btn-outline btn-sm" id="btnOpenLogin">Login</button>
+        <button class="btn btn-primary btn-sm" id="btnOpenRegister">Register</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HOME VIEW -->
+    <section id="view-home" class="view active">
+      <div class="hero">
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <span class="badge badge-neon">Competitive Gaming Platform</span>
+            <h1>PLAY HARD. <span class="accent">WIN BIG.</span></h1>
+            <p class="hero-subtitle">
+              Join daily and weekly esports tournaments, compete against top players,
+              climb the global leaderboard, and claim your share of the prize pool.
+            </p>
+            <div class="hero-cta">
+              <button class="btn btn-primary btn-lg" id="btnExploreTournaments">
+                Explore Tournaments
+              </button>
+              <button class="btn btn-outline btn-lg" id="btnHeroLeaderboard">
+                View Leaderboard
+              </button>
+            </div>
+            <div class="hero-stats">
+              <div class="stat-box">
+                <span class="stat-value" id="statTotalTournaments">0</span>
+                <span class="stat-label">Total Tournaments</span>
+              </div>
+              <div class="stat-box">
+                <span class="stat-value" id="statTotalPlayers">0</span>
+                <span class="stat-label">Registered Players</span>
+              </div>
+            </div>
+          </div>
+          <div class="hero-visual">
+            <div class="hero-card-glow">
+              <img
+                src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=900&q=80"
+                alt="Arena Esports Stage"
+                class="hero-img"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Featured Tournaments -->
+      <section class="section">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <h2>Featured <span class="accent">Tournaments</span></h2>
+              <p class="muted">Jump into upcoming and live competitions.</p>
+            </div>
+            <button class="btn btn-outline btn-sm" data-view-jump="tournaments">
+              View All
+            </button>
+          </div>
+          <div class="card-grid" id="featuredTournamentsGrid"></div>
+        </div>
+      </section>
+
+      <!-- Gaming Community Section -->
+      <section class="section section-alt">
+        <div class="container">
+          <div class="community-box">
+            <div class="community-text">
+              <span class="badge badge-neon">Community</span>
+              <h2>Built for <span class="accent">Competitors</span></h2>
+              <p class="muted">
+                Whether you are an aspiring solo player or a seasoned squad, Arena Esports
+                provides fair brackets, verified match results, and transparent rankings.
+              </p>
+              <ul class="community-list">
+                <li>Instant tournament registration with duplicate protection</li>
+                <li>Live status tracking for Upcoming, Live, and Completed events</li>
+                <li>Automated leaderboard points after every recorded match</li>
+              </ul>
+            </div>
+            <div class="community-cards">
+              <div class="mini-feature">
+                <h3>Fair Play</h3>
+                <p>Admin-verified match results and anti-duplicate registration.</p>
+              </div>
+              <div class="mini-feature">
+                <h3>Real Rewards</h3>
+                <p>Compete for cash prize pools and seasonal ranking points.</p>
+              </div>
+              <div class="mini-feature">
+                <h3>Track Progress</h3>
+                <p>Monitor your win rate, match history, and upcoming brackets.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Contact & Feedback Section -->
+      <section class="section">
+        <div class="container">
+          <div class="dash-grid">
+            <div class="panel">
+              <span class="badge badge-neon">Get in Touch</span>
+              <h2 class="mt-1">Contact <span class="accent">Details</span></h2>
+              <p class="muted mt-1">
+                Have questions about tournaments, rules, or sponsorships? Reach out to our team.
+              </p>
+              <div class="mt-2" style="display:flex;flex-direction:column;gap:0.6rem;">
+                <p><strong>Email:</strong> support@arenaesports.gg</p>
+                <p><strong>Discord:</strong> discord.gg/arenaesports</p>
+                <p><strong>Hours:</strong> Mon – Sun, 10:00 AM – 10:00 PM</p>
+              </div>
+            </div>
+
+            <div class="panel">
+              <h3>Send <span class="accent">Feedback</span></h3>
+              <form id="feedbackForm" class="form-stack mt-1">
+                <input type="text" id="fbName" class="input" placeholder="Your Name" required />
+                <input type="email" id="fbEmail" class="input" placeholder="Your Email" required />
+                <textarea
+                  id="fbMessage"
+                  class="input"
+                  rows="3"
+                  placeholder="Share your feedback or suggestions..."
+                  required
+                ></textarea>
+                <button type="submit" class="btn btn-primary">Submit Feedback</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <!-- TOURNAMENTS VIEW -->
+    <section id="view-tournaments" class="view">
+      <div class="container section">
+        <div class="section-header">
+          <div>
+            <h1>All <span class="accent">Tournaments</span></h1>
+            <p class="muted">Search, filter, and join active esports competitions.</p>
+          </div>
+        </div>
+
+        <div class="filters-bar">
+          <input
+            type="text"
+            id="tournamentSearch"
+            class="input"
+            placeholder="Search tournaments or games..."
+          />
+          <select id="filterGame" class="input">
+            <option value="all">All Games</option>
+            <option value="Valorant">Valorant</option>
+            <option value="Counter-Strike 2">Counter-Strike 2</option>
+            <option value="League of Legends">League of Legends</option>
+            <option value="Rocket League">Rocket League</option>
+          </select>
+          <select id="filterStatus" class="input">
+            <option value="all">All Statuses</option>
+            <option value="Upcoming">Upcoming</option>
+            <option value="Live">Live</option>
+            <option value="Completed">Completed</option>
+          </select>
+        </div>
+
+        <div class="card-grid" id="allTournamentsGrid"></div>
+      </div>
+    </section>
+
+    <!-- LEADERBOARD VIEW -->
+    <section id="view-leaderboard" class="view">
+      <div class="container section">
+        <div class="section-header">
+          <div>
+            <h1>Global <span class="accent">Leaderboard</span></h1>
+            <p class="muted">Top players ranked by tournament points.</p>
+          </div>
+        </div>
+
+        <div class="table-wrapper">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Rank</th>
+                <th>Player</th>
+                <th>Matches</th>
+                <th>Wins</th>
+                <th>Losses</th>
+                <th>Points</th>
+                <th>Win %</th>
+              </tr>
+            </thead>
+            <tbody id="leaderboardBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- PLAYER DASHBOARD VIEW -->
+    <section id="view-dashboard" class="view">
+      <div class="container section">
+        <div class="section-header">
+          <div>
+            <h1>Player <span class="accent">Dashboard</span></h1>
+            <p class="muted" id="playerWelcome">Manage your profile and tournaments.</p>
+          </div>
+          <button class="btn btn-outline btn-sm" id="btnDashLogout">Logout</button>
+        </div>
+
+        <div class="dash-grid">
+          <div class="panel">
+            <h3>Player Profile</h3>
+            <div class="profile-info" id="playerProfileInfo"></div>
+          </div>
+          <div class="panel">
+            <h3>Player Statistics</h3>
+            <div class="stats-mini-grid" id="playerStatsGrid"></div>
+          </div>
+        </div>
+
+        <div class="panel mt-2">
+          <h3>Joined & Upcoming Tournaments</h3>
+          <div class="card-grid mt-1" id="playerTournamentsGrid"></div>
+        </div>
+
+        <div class="panel mt-2">
+          <h3>Match History</h3>
+          <div class="table-wrapper mt-1">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Tournament</th>
+                  <th>Round</th>
+                  <th>Matchup</th>
+                  <th>Score</th>
+                  <th>Winner</th>
+                </tr>
+              </thead>
+              <tbody id="playerMatchesBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ADMIN DASHBOARD VIEW -->
+    <section id="view-admin" class="view">
+      <div class="container section">
+        <div class="section-header">
+          <div>
+            <h1>Admin <span class="accent">Dashboard</span></h1>
+            <p class="muted">Manage tournaments, match results, and players.</p>
+          </div>
+        </div>
+
+        <div class="stats-mini-grid" id="adminStatsGrid"></div>
+
+        <div class="dash-grid mt-2">
+          <!-- Create / Edit Tournament Form -->
+          <div class="panel">
+            <h3 id="adminFormTitle">Create Tournament</h3>
+            <form id="adminTournamentForm" class="form-stack mt-1">
+              <input type="hidden" id="editTournamentId" />
+              <input type="text" id="tName" class="input" placeholder="Tournament Name" required />
+              <input type="text" id="tGame" class="input" placeholder="Game (e.g. Valorant)" required />
+              <input type="url" id="tBanner" class="input" placeholder="Banner Image URL (optional)" />
+              <textarea
+                id="tDescription"
+                class="input"
+                rows="3"
+                placeholder="Tournament Description"
+                required
+              ></textarea>
+              <div class="form-row">
+                <input type="text" id="tEntry" class="input" placeholder="Entry Info (e.g. Free Entry)" />
+                <input type="text" id="tPrize" class="input" placeholder="Prize Pool (e.g. $2,500)" required />
+              </div>
+              <div class="form-row">
+                <input type="datetime-local" id="tStartDate" class="input" required />
+                <input
+                  type="number"
+                  id="tMaxPlayers"
+                  class="input"
+                  min="2"
+                  max="1024"
+                  placeholder="Max Players"
+                  required
+                />
+              </div>
+              <select id="tStatus" class="input">
+                <option value="Upcoming">Upcoming</option>
+                <option value="Live">Live</option>
+                <option value="Completed">Completed</option>
+              </select>
+              <div class="form-row">
+                <button type="submit" class="btn btn-primary" id="btnSaveTournament">
+                  Save Tournament
+                </button>
+                <button type="button" class="btn btn-outline hidden" id="btnCancelEdit">
+                  Cancel Edit
+                </button>
+              </div>
+            </form>
+          </div>
+
+          <!-- Record Match Result Form -->
+          <div class="panel">
+            <h3>Record Match Result</h3>
+            <form id="adminMatchForm" class="form-stack mt-1">
+              <select id="mTournament" class="input" required></select>
+              <select id="mPlayer1" class="input" required></select>
+              <select id="mPlayer2" class="input" required></select>
+              <select id="mWinner" class="input" required></select>
+              <div class="form-row">
+                <input type="text" id="mScore" class="input" placeholder="Score (e.g. 2 - 1)" required />
+                <input type="text" id="mRound" class="input" placeholder="Round (e.g. Finals)" />
+              </div>
+              <button type="submit" class="btn btn-primary">Record Result</button>
+            </form>
+          </div>
+        </div>
+
+        <!-- Manage Tournaments Table -->
+        <div class="panel mt-2">
+          <h3>Manage Tournaments</h3>
+          <div class="table-wrapper mt-1">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Name</th>
+                  <th>Game</th>
+                  <th>Status</th>
+                  <th>Players</th>
+                  <th>Prize</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="adminTournamentsBody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Manage Users Table -->
+        <div class="panel mt-2">
+          <h3>Manage Users</h3>
+          <div class="table-wrapper mt-1">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Username</th>
+                  <th>Email</th>
+                  <th>Role</th>
+                  <th>Points</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="adminUsersBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <span class="logo-text">ARENA <span class="accent">ESPORTS</span></span>
+        <p class="muted">Competitive Gaming & Tournament Platform</p>
+      </div>
+      <div class="social-links">
+        <a href="https://discord.com" target="_blank" rel="noopener noreferrer">Discord</a>
+        <a href="https://twitch.tv" target="_blank" rel="noopener noreferrer">Twitch</a>
+        <a href="https://x.com" target="_blank" rel="noopener noreferrer">X / Twitter</a>
+        <a href="https://youtube.com" target="_blank" rel="noopener noreferrer">YouTube</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Auth Modal -->
+  <div class="modal hidden" id="authModal">
+    <div class="modal-backdrop" data-close-modal="authModal"></div>
+    <div class="modal-card">
+      <button class="modal-close" data-close-modal="authModal">&times;</button>
+      <div class="auth-tabs">
+        <button class="auth-tab active" data-auth-tab="login">Login</button>
+        <button class="auth-tab" data-auth-tab="register">Register</button>
+      </div>
+
+      <form id="loginForm" class="form-stack">
+        <input type="email" id="loginEmail" class="input" placeholder="Email Address" required />
+        <input type="password" id="loginPassword" class="input" placeholder="Password" required />
+        <button type="submit" class="btn btn-primary">Login</button>
+      </form>
+
+      <form id="registerForm" class="form-stack hidden">
+        <input type="text" id="regUsername" class="input" placeholder="Username" required minlength="3" />
+        <input type="email" id="regEmail" class="input" placeholder="Email Address" required />
+        <input type="password" id="regPassword" class="input" placeholder="Password (min 6 chars)" required minlength="6" />
+        <button type="submit" class="btn btn-primary">Create Account</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Tournament Details Modal -->
+  <div class="modal hidden" id="tournamentModal">
+    <div class="modal-backdrop" data-close-modal="tournamentModal"></div>
+    <div class="modal-card modal-lg" id="tournamentModalContent"></div>
+  </div>
+
+  <!-- Confirmation Dialog Modal -->
+  <div class="modal hidden" id="confirmModal">
+    <div class="modal-backdrop" data-close-modal="confirmModal"></div>
+    <div class="modal-card">
+      <h3 id="confirmTitle">Confirm Action</h3>
+      <p id="confirmMessage" class="muted mt-1"></p>
+      <div class="form-row mt-2">
+        <button class="btn btn-outline" id="btnConfirmCancel">Cancel</button>
+        <button class="btn btn-primary" id="btnConfirmOk">Confirm</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Loading Overlay & Toast Container -->
+  <div class="loader-overlay hidden" id="loaderOverlay">
+    <div class="spinner"></div>
+  </div>
+  <div class="toast-container" id="toastContainer"></div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
